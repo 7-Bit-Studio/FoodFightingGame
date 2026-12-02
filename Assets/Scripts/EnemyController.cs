@@ -235,7 +235,7 @@ public class EnemyController : MonoBehaviour
     {
         if (isAttacking)
         {
-            
+
             if (doesAttackKillEnemy)
             {
                 if (currentSpriteIndex + 1 >= enemySprites.Length)
@@ -243,9 +243,12 @@ public class EnemyController : MonoBehaviour
                     DoAttack(damage);
                     Kill();
                 }
+            } else
+            {
+                DoAttack(damage);
             }
+            
         }
-
         if (wasJustHit)
         {
             //Debug.Log($"Enemy was just hit. Stunned: {isStunned}, Should Stun: {shouldStunPseudoGlobal}, Time since hit: {Time.time - hitTime}");
@@ -429,5 +432,6 @@ public class EnemyController : MonoBehaviour
         Debug.Log("DoAttack Entered");
         timeAtLastAttack = Time.time;
         playerController.OnHit(damage);
+        isAttacking = false;
     }
 }

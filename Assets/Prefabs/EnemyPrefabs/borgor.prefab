@@ -122,13 +122,12 @@ MonoBehaviour:
   exitDetectionRadius: 15
   damage: 3
   attackDelay: 1000
-  enemyAttack: {fileID: 0}
+  enemyAttack: {fileID: 2800000, guid: 8b5e389cc4dd4ae43b052e5ba1bd00e0, type: 3}
   doesAttackAffectEnemySprite: 0
   doesAttackKillEnemy: 0
   dropItemID: 0
   isStunned: 0
   isFarAway: 0
-  canMove: 1
 --- !u!58 &8302709314100219333
 CircleCollider2D:
   m_ObjectHideFlags: 0

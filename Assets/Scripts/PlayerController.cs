@@ -49,6 +49,11 @@ public class PlayerController : MonoBehaviour
     private Vector3 moveInput;
     private int baseMult = 1;
 
+    [SerializeField] private float invulnTime = 1.0f;
+
+    private float SincelastHit = 0.0f;
+
+
     // PlayerController values
     public Transform playerTransform;
     public Vector3 playerPos;
@@ -173,6 +178,8 @@ public class PlayerController : MonoBehaviour
         // Setting current-frame constants
         deltaTime = Time.deltaTime;
         moveAction = moveActionReference.action;
+
+        SincelastHit += deltaTime;
 
         HandleInputs();
     
@@ -493,13 +500,16 @@ public class PlayerController : MonoBehaviour
 
     public void OnHit(int damage)
     {
+
         Debug.Log("OnHit Entered");
+        if (SincelastHit < invulnTime) return;
         int dealtDamage = damage - defense;
         dealtDamage = Math.Max(0, dealtDamage);
 
         health -= dealtDamage;
         data.health = health;
         timeAtLastHit = Time.time;
+        SincelastHit = 0;
 
         Debug.Log($"Player took {dealtDamage} damage. Health is now {health}. Time since last hit: {Time.time - timeAtLastHit}");
 
