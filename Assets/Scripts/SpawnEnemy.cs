@@ -12,6 +12,8 @@ public class SpawnEnemy : MonoBehaviour
     [SerializeField] private float spawnIntervalMin = 0.5f;
     [SerializeField] private float spawnIntervalMax = 2f;
     [SerializeField] private float spawnRadius = 5f;
+
+    [SerializeField] private bool isBoss = false;
     private Functions funcs = new();
 	private FunctionsInstance funcInst = new();
 	private float nextSpawnTime;
@@ -37,7 +39,7 @@ public class SpawnEnemy : MonoBehaviour
 	// Update is called once per frame
 	void Update()
 	{
-        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu) return;
+        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
         if (Time.time >= nextSpawnTime)
         {
             DoSpawnEnemy();
@@ -73,5 +75,9 @@ public class SpawnEnemy : MonoBehaviour
         enemyPrefab.transform.position += new Vector3(distance * Mathf.Cos(angle), distance * Mathf.Sin(angle), 0);
         enemyPrefab.GetComponent<EnemyController>().isStunned = false;
         enemyPrefab.GetComponent<EnemyController>().enemyAttack = PossibleEnemies[randomIndex].GetComponent<EnemyController>().enemyAttack;
+        if (isBoss)
+        {
+            Destroy(this.gameObject);
+        }
     }
 }

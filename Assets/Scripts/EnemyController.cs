@@ -134,7 +134,7 @@ public class EnemyController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (cMenu.showCraftingMenu || uiMenu.GameOverScreen.activeSelf || uiMenu.showPauseMenu) return;
+        if (cMenu.showCraftingMenu || uiMenu.GameOverScreen.activeSelf || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
 
         if (!transform.gameObject.activeSelf) return;
         if (health <= 0)
@@ -229,6 +229,10 @@ public class EnemyController : MonoBehaviour
         }
         isAlive = false;
         enemyTransform.gameObject.SetActive(false);
+        if (isBoss)
+        {
+            uiMenu.showWinScreen = true;
+        }
         Destroy(enemyTransform.gameObject, 0.5f);
     }
     void UpdateMovement()

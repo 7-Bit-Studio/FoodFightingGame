@@ -27,6 +27,8 @@ public class UIText : MonoBehaviour
     [SerializeField] private GameObject promptBackground;
     [SerializeField] private GameObject PauseMenu;
     public GameObject GameOverScreen;
+
+    public GameObject WinScreen;
     private Transform TopLeftCorner;
     [SerializeField] private Transform abovePlayer;
     private Functions funcs = new();
@@ -47,6 +49,8 @@ public class UIText : MonoBehaviour
     private int screenWidth;
     private int screenHeight;
     private bool showDebugInfo;
+
+    public bool showWinScreen;
     private float elapsed;
     private int frames;
     [SerializeField] private bool showWASDPrompt;
@@ -100,6 +104,7 @@ public class UIText : MonoBehaviour
             GameOverScreen.SetActive(false);
         }
         GameOverScreen.gameObject.SetActive(false);
+        WinScreen.gameObject.SetActive(false);
         
     }
 
@@ -139,6 +144,10 @@ public class UIText : MonoBehaviour
         if (wPressed && aPressed && sPressed && dPressed && showWASDPrompt)
         {
             showWASDPrompt = false;
+        }
+        if (showWinScreen)
+        {
+            WinScreen.gameObject.SetActive(true);
         }
 
         data = movement.data;

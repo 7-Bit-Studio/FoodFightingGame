@@ -152,7 +152,7 @@ public class PlayerController : MonoBehaviour
     public void Update()
     {
 
-        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu) return;
+        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
         
         if (cheatMode)
         {
