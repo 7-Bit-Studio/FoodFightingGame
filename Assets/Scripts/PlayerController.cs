@@ -23,10 +23,8 @@ public class PlayerController : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private InputActionReference moveActionReference;
     [SerializeField] private Texture2D playerTexture;
-    [SerializeField] private GameObject GameOverScreen;
     [SerializeField] private float maxSpeed = 5f;
     [SerializeField] private float playerAcc = 5f;
-    public bool canMove = true;
 
 
     [Header("Attack Settings")]
@@ -50,6 +48,11 @@ public class PlayerController : MonoBehaviour
     private Vector2 moveInputVector2;
     private Vector3 moveInput;
     private int baseMult = 1;
+
+    [SerializeField] private float invulnTime = 1.0f;
+
+    private float SincelastHit = 0.0f;
+
 
     // PlayerController values
     public Transform playerTransform;
@@ -78,8 +81,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private GameObject playerRangedAttackPrefab;
 
 
-    //CraftingMenu
+    //Menus
     private CraftingMenu cMenu;
+    private UIText uiMenu;
 
 
     void Awake()
@@ -107,12 +111,7 @@ public class PlayerController : MonoBehaviour
             RangedAttacks = new GameObject[] { Instantiate(playerRangedAttackPrefab) };
         }
 
-        if (GameOverScreen == null)
-        {
-            Debug.LogWarning("GameOverScreen is not assigned in the inspector.");
-            GameOverScreen = new GameObject("GameOverScreen", typeof(GameOver));
-            GameOverScreen.SetActive(false);
-        }
+        
         MeleeAttacks[0].GetComponent<PlayerAttackMelee>().range = attackRange;
         MeleeAttacks[0].GetComponent<PlayerAttackMelee>().doesStun = false;
 
@@ -132,6 +131,7 @@ public class PlayerController : MonoBehaviour
         playerPos = playerTransform.position;
 
         cMenu = GetComponent<CraftingMenu>();
+        uiMenu = GetComponent<UIText>();
 
         facing = VarTypes.Direction.Down;
 
@@ -144,9 +144,6 @@ public class PlayerController : MonoBehaviour
         lineRenderer.startColor = Color.black;
         lineRenderer.endColor = Color.black;
 
-        GameOverScreen.SetActive(false);
-        GameOverScreen.transform.position = playerPos;
-
         transform.Find("Main Camera").position = playerPos + new Vector3(0, 0, -10);
         GetComponent<SpriteRenderer>().sprite = currentSprite;
     }
@@ -154,7 +151,10 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     public void Update()
     {
-        if(cheatMode)
+
+        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
+        
+        if (cheatMode)
         {
             baseMult = 1000;
         }
@@ -172,12 +172,14 @@ public class PlayerController : MonoBehaviour
                 animationDirectionMultiplier *= -1;
             }
         }
+        
 
-        canMove = !cMenu.showCraftingMenu;
 
         // Setting current-frame constants
         deltaTime = Time.deltaTime;
         moveAction = moveActionReference.action;
+
+        SincelastHit += deltaTime;
 
         HandleInputs();
     
@@ -309,8 +311,6 @@ public class PlayerController : MonoBehaviour
     void HandleInputs()
     {
 
-        if (!canMove) return;
-
         if (Keyboard.current.ctrlKey.isPressed && Keyboard.current.qKey.wasPressedThisFrame)
         {
             string debugImageName = "Hide-the-pain-Harold-large-meme-8_0";
@@ -382,8 +382,6 @@ public class PlayerController : MonoBehaviour
     void UpdateMovement()
     {
 
-        if (!canMove) return;
-
         AccelerationMovement();
 
         UpdatePosition();
@@ -423,7 +421,7 @@ public class PlayerController : MonoBehaviour
         }
 
         data.direction = facing;
-        GameOverScreen.transform.position = playerPos;
+
     }
 
     void UpdatePlayerFacingDirection()
@@ -502,19 +500,23 @@ public class PlayerController : MonoBehaviour
 
     public void OnHit(int damage)
     {
+
         Debug.Log("OnHit Entered");
+        if (SincelastHit < invulnTime) return;
         int dealtDamage = damage - defense;
         dealtDamage = Math.Max(0, dealtDamage);
 
         health -= dealtDamage;
         data.health = health;
         timeAtLastHit = Time.time;
+        SincelastHit = 0;
 
         Debug.Log($"Player took {dealtDamage} damage. Health is now {health}. Time since last hit: {Time.time - timeAtLastHit}");
 
         if (health <= 0 && canDie && !cheatMode)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            //SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            uiMenu.GameOver();
         }
     }
 }

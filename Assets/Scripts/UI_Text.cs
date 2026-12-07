@@ -25,6 +25,10 @@ public class UIText : MonoBehaviour
     [SerializeField] private bool debugLogging = false;
     [SerializeField] private TextMeshProUGUI WASDPrompt;
     [SerializeField] private GameObject promptBackground;
+    [SerializeField] private GameObject PauseMenu;
+    public GameObject GameOverScreen;
+
+    public GameObject WinScreen;
     private Transform TopLeftCorner;
     [SerializeField] private Transform abovePlayer;
     private Functions funcs = new();
@@ -45,9 +49,12 @@ public class UIText : MonoBehaviour
     private int screenWidth;
     private int screenHeight;
     private bool showDebugInfo;
+
+    public bool showWinScreen;
     private float elapsed;
     private int frames;
     [SerializeField] private bool showWASDPrompt;
+    public bool showPauseMenu = false;
     private bool wPressed;
     private bool aPressed;
     private bool sPressed;
@@ -90,6 +97,15 @@ public class UIText : MonoBehaviour
     {
         ScreenInit();
         InitializeVars();
+        if (GameOverScreen == null)
+        {
+            Debug.LogWarning("GameOverScreen is not assigned in the inspector.");
+            GameOverScreen = new GameObject("GameOverScreen", typeof(GameOver));
+            GameOverScreen.SetActive(false);
+        }
+        GameOverScreen.gameObject.SetActive(false);
+        WinScreen.gameObject.SetActive(false);
+        
     }
 
     // Update is called once per frame
@@ -109,6 +125,13 @@ public class UIText : MonoBehaviour
             FPSTextElement.gameObject.SetActive(true);
             SpeedElement.gameObject.SetActive(true);
         }
+        if (!showPauseMenu)
+        {
+            PauseMenu.gameObject.SetActive(false);
+        } else if (showPauseMenu)
+        {
+            PauseMenu.gameObject.SetActive(true);
+        }
         if (showWASDPrompt)
         {
             WASDPrompt.gameObject.SetActive(true);
@@ -121,6 +144,10 @@ public class UIText : MonoBehaviour
         if (wPressed && aPressed && sPressed && dPressed && showWASDPrompt)
         {
             showWASDPrompt = false;
+        }
+        if (showWinScreen)
+        {
+            WinScreen.gameObject.SetActive(true);
         }
 
         data = movement.data;
@@ -177,6 +204,10 @@ public class UIText : MonoBehaviour
         {
             dPressed = true;
         }
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            showPauseMenu = !showPauseMenu;
+        }
     }
 
     void SetText(Text textElement, string text)
@@ -192,5 +223,10 @@ public class UIText : MonoBehaviour
     void FPSFileWrite()
     {
         File.AppendAllText(Path.Combine(docPath, docName), $"{Time.time},\t{currFPS}\n");
+    }
+
+    public void GameOver()
+    {
+        GameOverScreen.SetActive( true );
     }
 }

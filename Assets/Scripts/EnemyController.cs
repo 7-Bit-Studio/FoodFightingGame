@@ -30,6 +30,8 @@ public class EnemyController : MonoBehaviour
     [Header("Enemy Attack Settings")]
     [SerializeField] private int damage = 10;
     [SerializeField] private float attackDelay = 0.5f;
+
+   
     public Texture2D enemyAttack;
     [SerializeField] private bool doesAttackAffectEnemySprite = false;
     [SerializeField] private bool doesAttackKillEnemy = false;
@@ -61,6 +63,7 @@ public class EnemyController : MonoBehaviour
     private Vector3 normalizedPlayerDirection;
     private GameObject player;
     private CraftingMenu cMenu;
+    private UIText uiMenu;
     public bool isStunned;
     private bool wasJustHit;
     private float hitTime;
@@ -68,7 +71,6 @@ public class EnemyController : MonoBehaviour
     private Transform healthValueTransform;
     private int startHealth;
     public bool isFarAway = false;
-    [SerializeField] private bool canMove = true;
 
 
     private bool isAlive;
@@ -87,6 +89,7 @@ public class EnemyController : MonoBehaviour
         player = funcInst.GetSiblingGameObject("Player");
         playerController = player.GetComponent<PlayerController>();
         cMenu = player.GetComponent<CraftingMenu>();
+        uiMenu = player.GetComponent<UIText>();
 
         playerData = playerController.data;
 
@@ -131,7 +134,8 @@ public class EnemyController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (cMenu.showCraftingMenu || uiMenu.GameOverScreen.activeSelf || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
+
         if (!transform.gameObject.activeSelf) return;
         if (health <= 0)
         {
@@ -153,7 +157,7 @@ public class EnemyController : MonoBehaviour
         else isFarAway = false;
 
 
-        canMove = !cMenu.showCraftingMenu;
+        
 
         if (isFarAway) return;
 
@@ -225,15 +229,17 @@ public class EnemyController : MonoBehaviour
         }
         isAlive = false;
         enemyTransform.gameObject.SetActive(false);
+        if (isBoss)
+        {
+            uiMenu.showWinScreen = true;
+        }
         Destroy(enemyTransform.gameObject, 0.5f);
     }
     void UpdateMovement()
     {
-
-        if (!canMove) return;
         if (isAttacking)
         {
-            
+
             if (doesAttackKillEnemy)
             {
                 if (currentSpriteIndex + 1 >= enemySprites.Length)
@@ -241,9 +247,12 @@ public class EnemyController : MonoBehaviour
                     DoAttack(damage);
                     Kill();
                 }
+            } else
+            {
+                DoAttack(damage);
             }
+            
         }
-
         if (wasJustHit)
         {
             //Debug.Log($"Enemy was just hit. Stunned: {isStunned}, Should Stun: {shouldStunPseudoGlobal}, Time since hit: {Time.time - hitTime}");
@@ -427,5 +436,6 @@ public class EnemyController : MonoBehaviour
         Debug.Log("DoAttack Entered");
         timeAtLastAttack = Time.time;
         playerController.OnHit(damage);
+        isAttacking = false;
     }
 }
