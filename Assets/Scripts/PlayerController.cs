@@ -95,6 +95,8 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+        
+
         lineRenderer = GetComponent<LineRenderer>();
 
         if(lineRenderer == null)

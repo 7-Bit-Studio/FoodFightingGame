@@ -420,6 +420,8 @@ namespace Assets.Globals
 
         };
 
+        public Transform PlayerPosBeforeHouse;
+
         public static float framesPerSecond;
     }
 }

@@ -1,0 +1,1302 @@
+fileFormatVersion: 2
+guid: f6c7db9fcce5e1240bb238ee3c68245a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7854031727550520588
+    second: Frying Pan Pop up hud_0
+  - first:
+      213: 654428675124649281
+    second: Frying Pan Pop up hud_1
+  - first:
+      213: -6954649384127606432
+    second: Frying Pan Pop up hud_2
+  - first:
+      213: -3716736491662003854
+    second: Frying Pan Pop up hud_3
+  - first:
+      213: -5137973759389253286
+    second: Frying Pan Pop up hud_4
+  - first:
+      213: -8554049813964778142
+    second: Frying Pan Pop up hud_5
+  - first:
+      213: -2210067309587795070
+    second: Frying Pan Pop up hud_6
+  - first:
+      213: -2380768084160839827
+    second: Frying Pan Pop up hud_7
+  - first:
+      213: -5010709438711091182
+    second: Frying Pan Pop up hud_8
+  - first:
+      213: -7572262900178668142
+    second: Frying Pan Pop up hud_9
+  - first:
+      213: -3224548334332519970
+    second: Frying Pan Pop up hud_10
+  - first:
+      213: -2960353751935883064
+    second: Frying Pan Pop up hud_11
+  - first:
+      213: -4742001353812492913
+    second: Frying Pan Pop up hud_12
+  - first:
+      213: 5446045503709367842
+    second: Frying Pan Pop up hud_13
+  - first:
+      213: 2395399222784494339
+    second: Frying Pan Pop up hud_14
+  - first:
+      213: 1181790330120832641
+    second: Frying Pan Pop up hud_15
+  - first:
+      213: 1250355617124545524
+    second: Frying Pan Pop up hud_16
+  - first:
+      213: -3541649131689208364
+    second: Frying Pan Pop up hud_17
+  - first:
+      213: 653162148199173290
+    second: Frying Pan Pop up hud_18
+  - first:
+      213: -4407641574504134290
+    second: Frying Pan Pop up hud_19
+  - first:
+      213: -8957402508246997628
+    second: Frying Pan Pop up hud_20
+  - first:
+      213: 8484228014509173780
+    second: Frying Pan Pop up hud_21
+  - first:
+      213: -4113561772064941658
+    second: Frying Pan Pop up hud_22
+  - first:
+      213: 5514238786067718721
+    second: Frying Pan Pop up hud_23
+  - first:
+      213: -401138720706903966
+    second: Frying Pan Pop up hud_24
+  - first:
+      213: 2956350000472562916
+    second: Frying Pan Pop up hud_25
+  - first:
+      213: 1747685903578052897
+    second: Frying Pan Pop up hud_26
+  - first:
+      213: -2639472766765460060
+    second: Frying Pan Pop up hud_27
+  - first:
+      213: -2394725905394245696
+    second: Frying Pan Pop up hud_28
+  - first:
+      213: -3032248608307747854
+    second: Frying Pan Pop up hud_29
+  - first:
+      213: 7975869329004075253
+    second: Frying Pan Pop up hud_30
+  - first:
+      213: -5426394380785598527
+    second: Frying Pan Pop up hud_31
+  - first:
+      213: 4414966236046855150
+    second: Frying Pan Pop up hud_32
+  - first:
+      213: 757841578512850167
+    second: Frying Pan Pop up hud_33
+  - first:
+      213: -8666915523477488078
+    second: Frying Pan Pop up hud_34
+  - first:
+      213: 1298134594243919868
+    second: Frying Pan Pop up hud_35
+  - first:
+      213: -480825117512981546
+    second: Frying Pan Pop up hud_36
+  - first:
+      213: -8978316779912048638
+    second: Frying Pan Pop up hud_37
+  - first:
+      213: 4506692430311866826
+    second: Frying Pan Pop up hud_38
+  - first:
+      213: -1286883337041600446
+    second: Frying Pan Pop up hud_39
+  - first:
+      213: -405827083099120899
+    second: Frying Pan Pop up hud_40
+  - first:
+      213: 8222851013020826196
+    second: Frying Pan Pop up hud_41
+  - first:
+      213: -2622197901844011967
+    second: Frying Pan Pop up hud_42
+  - first:
+      213: 2604320200834611932
+    second: Frying Pan Pop up hud_43
+  - first:
+      213: -1400928226042647985
+    second: Frying Pan Pop up hud_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ddb476e302ffc60800000000000000
+      internalID: 7854031727550520588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d52a7a96ff41900800000000000000
+      internalID: 654428675124649281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0615fa18b3f1c7f90800000000000000
+      internalID: -6954649384127606432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27131ca5adf7b6cc0800000000000000
+      internalID: -3716736491662003854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a514356861042b8b0800000000000000
+      internalID: -5137973759389253286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 287
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26512a7f309e94980800000000000000
+      internalID: -8554049813964778142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 287
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283f05acd734451e0800000000000000
+      internalID: -2210067309587795070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f71039a00d5fed0800000000000000
+      internalID: -2380768084160839827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_8
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210bde83052667ab0800000000000000
+      internalID: -5010709438711091182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2953bf8030be9e690800000000000000
+      internalID: -7572262900178668142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_10
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed95803df5a1043d0800000000000000
+      internalID: -3224548334332519970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ed5e72f5bae6d0800000000000000
+      internalID: -2960353751935883064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_12
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 239
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8db59594e6013eb0800000000000000
+      internalID: -4742001353812492913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 239
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ec53ff78d349b40800000000000000
+      internalID: 5446045503709367842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b0159d6ea2e3120800000000000000
+      internalID: 2395399222784494339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_15
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18608d93b00966010800000000000000
+      internalID: 1181790330120832641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f37f912fc72a5110800000000000000
+      internalID: 1250355617124545524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5189211e889dec0800000000000000
+      internalID: -3541649131689208364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac8420638f701900800000000000000
+      internalID: 653162148199173290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_19
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 191
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6900763759e4d2c0800000000000000
+      internalID: -4407641574504134290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 191
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485aeb980e9e0b380800000000000000
+      internalID: -8957402508246997628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cac368d680eb570800000000000000
+      internalID: 8484228014509173780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a95176ec51b9e6c0800000000000000
+      internalID: -4113561772064941658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_23
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1426f32d5f2868c40800000000000000
+      internalID: 5514238786067718721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2604c96757ede6af0800000000000000
+      internalID: -401138720706903966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_25
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec94e979a0170920800000000000000
+      internalID: 2956350000472562916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_26
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 143
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1293ab5d117014810800000000000000
+      internalID: 1747685903578052897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_27
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 143
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a590aec085be5bd0800000000000000
+      internalID: -2639472766765460060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfdc821a7934ced0800000000000000
+      internalID: -2394725905394245696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3e42fc4f94be5d0800000000000000
+      internalID: -3032248608307747854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8983295eaffae60800000000000000
+      internalID: 7975869329004075253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf391a9f0391b4b0800000000000000
+      internalID: -5426394380785598527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_32
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb8ae2766c154d30800000000000000
+      internalID: 4414966236046855150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_33
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 95
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc974386e4648a00800000000000000
+      internalID: 757841578512850167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 95
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e3ecc204ee8b780800000000000000
+      internalID: -8666915523477488078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfffd802986e30210800000000000000
+      internalID: 1298134594243919868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_36
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ad876a14c359f0800000000000000
+      internalID: -480825117512981546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_37
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200d964357c966380800000000000000
+      internalID: -8978316779912048638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_38
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac14eac43ecfa8e30800000000000000
+      internalID: 4506692430311866826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_39
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24024445c62142ee0800000000000000
+      internalID: -1286883337041600446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_40
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 47
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfad4a70b663e5af0800000000000000
+      internalID: -405827083099120899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_41
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 47
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a31180e6f6d1270800000000000000
+      internalID: 8222851013020826196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14420d9b6e41c9bd0800000000000000
+      internalID: -2622197901844011967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdafe14ac67642420800000000000000
+      internalID: 2604320200834611932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frying Pan Pop up hud_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ae8ea6337ee8ce0800000000000000
+      internalID: -1400928226042647985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frying Pan Pop up hud_0: 7854031727550520588
+      Frying Pan Pop up hud_1: 654428675124649281
+      Frying Pan Pop up hud_10: -3224548334332519970
+      Frying Pan Pop up hud_11: -2960353751935883064
+      Frying Pan Pop up hud_12: -4742001353812492913
+      Frying Pan Pop up hud_13: 5446045503709367842
+      Frying Pan Pop up hud_14: 2395399222784494339
+      Frying Pan Pop up hud_15: 1181790330120832641
+      Frying Pan Pop up hud_16: 1250355617124545524
+      Frying Pan Pop up hud_17: -3541649131689208364
+      Frying Pan Pop up hud_18: 653162148199173290
+      Frying Pan Pop up hud_19: -4407641574504134290
+      Frying Pan Pop up hud_2: -6954649384127606432
+      Frying Pan Pop up hud_20: -8957402508246997628
+      Frying Pan Pop up hud_21: 8484228014509173780
+      Frying Pan Pop up hud_22: -4113561772064941658
+      Frying Pan Pop up hud_23: 5514238786067718721
+      Frying Pan Pop up hud_24: -401138720706903966
+      Frying Pan Pop up hud_25: 2956350000472562916
+      Frying Pan Pop up hud_26: 1747685903578052897
+      Frying Pan Pop up hud_27: -2639472766765460060
+      Frying Pan Pop up hud_28: -2394725905394245696
+      Frying Pan Pop up hud_29: -3032248608307747854
+      Frying Pan Pop up hud_3: -3716736491662003854
+      Frying Pan Pop up hud_30: 7975869329004075253
+      Frying Pan Pop up hud_31: -5426394380785598527
+      Frying Pan Pop up hud_32: 4414966236046855150
+      Frying Pan Pop up hud_33: 757841578512850167
+      Frying Pan Pop up hud_34: -8666915523477488078
+      Frying Pan Pop up hud_35: 1298134594243919868
+      Frying Pan Pop up hud_36: -480825117512981546
+      Frying Pan Pop up hud_37: -8978316779912048638
+      Frying Pan Pop up hud_38: 4506692430311866826
+      Frying Pan Pop up hud_39: -1286883337041600446
+      Frying Pan Pop up hud_4: -5137973759389253286
+      Frying Pan Pop up hud_40: -405827083099120899
+      Frying Pan Pop up hud_41: 8222851013020826196
+      Frying Pan Pop up hud_42: -2622197901844011967
+      Frying Pan Pop up hud_43: 2604320200834611932
+      Frying Pan Pop up hud_44: -1400928226042647985
+      Frying Pan Pop up hud_5: -8554049813964778142
+      Frying Pan Pop up hud_6: -2210067309587795070
+      Frying Pan Pop up hud_7: -2380768084160839827
+      Frying Pan Pop up hud_8: -5010709438711091182
+      Frying Pan Pop up hud_9: -7572262900178668142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
