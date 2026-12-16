@@ -547,6 +547,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4653339814167236600, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: canDie
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4653339814167236600, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
+      propertyPath: cheatMode
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4692590423693973822, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
@@ -748,6 +752,14 @@ PrefabInstance:
     - target: {fileID: 8257200264824312146, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550748688882877898, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
+      propertyPath: spawnIntervalMax
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8550748688882877898, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
+      propertyPath: spawnIntervalMin
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 8550748688882877898, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: PossibleEnemies.Array.size
@@ -1296,7 +1308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7410420807455530782, guid: 96fec238f49cabd49b3f6da684c0f387, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
