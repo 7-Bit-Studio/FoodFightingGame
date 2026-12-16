@@ -12,6 +12,7 @@ using UnityEngine.InputSystem;
 // Custom Datatypes
 using Assets.Globals;
 using TMPro;
+using UnityEditor.Search;
 
 public class UIText : MonoBehaviour
 {
@@ -26,6 +27,8 @@ public class UIText : MonoBehaviour
     [SerializeField] private TextMeshProUGUI WASDPrompt;
     [SerializeField] private GameObject promptBackground;
     [SerializeField] private GameObject PauseMenu;
+
+    [SerializeField] private GameObject OptionsMenu;
     public GameObject GameOverScreen;
 
     public GameObject WinScreen;
@@ -51,6 +54,8 @@ public class UIText : MonoBehaviour
     private bool showDebugInfo;
 
     public bool showWinScreen;
+
+    public bool showOptionsMenu;
     private float elapsed;
     private int frames;
     [SerializeField] private bool showWASDPrompt;
@@ -105,6 +110,7 @@ public class UIText : MonoBehaviour
         }
         GameOverScreen.gameObject.SetActive(false);
         WinScreen.gameObject.SetActive(false);
+
         
     }
 
@@ -148,6 +154,12 @@ public class UIText : MonoBehaviour
         if (showWinScreen)
         {
             WinScreen.gameObject.SetActive(true);
+        } if (showOptionsMenu) 
+        {
+            OptionsMenu.gameObject.SetActive(true);
+        } else if (!showOptionsMenu)
+        {
+            OptionsMenu.gameObject.SetActive(false);
         }
 
         data = movement.data;

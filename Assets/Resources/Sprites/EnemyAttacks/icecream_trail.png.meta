@@ -1,0 +1,1874 @@
+fileFormatVersion: 2
+guid: f156ecfef6318404a95029a65ccb5cb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2577428091703839819
+    second: icecream_trail_0
+  - first:
+      213: 6322709615938190151
+    second: icecream_trail_1
+  - first:
+      213: -2603509264381736883
+    second: icecream_trail_2
+  - first:
+      213: -956586970126606454
+    second: icecream_trail_3
+  - first:
+      213: 3175189983079986400
+    second: icecream_trail_4
+  - first:
+      213: -2523904448138535698
+    second: icecream_trail_5
+  - first:
+      213: 7326432848127029656
+    second: icecream_trail_6
+  - first:
+      213: -5790567818215467295
+    second: icecream_trail_7
+  - first:
+      213: 2041806442763690806
+    second: icecream_trail_8
+  - first:
+      213: 6090031479422118358
+    second: icecream_trail_9
+  - first:
+      213: 8774875681666793261
+    second: icecream_trail_10
+  - first:
+      213: -5802278692363098723
+    second: icecream_trail_11
+  - first:
+      213: -2161919219556891664
+    second: icecream_trail_12
+  - first:
+      213: -5012568737244523387
+    second: icecream_trail_13
+  - first:
+      213: 1905013985043365007
+    second: icecream_trail_14
+  - first:
+      213: -806829883835980709
+    second: icecream_trail_15
+  - first:
+      213: 2537857192572437882
+    second: icecream_trail_16
+  - first:
+      213: 6259408858583757432
+    second: icecream_trail_17
+  - first:
+      213: -5233585409283332627
+    second: icecream_trail_18
+  - first:
+      213: 9055521939841334756
+    second: icecream_trail_19
+  - first:
+      213: -7637895577642949216
+    second: icecream_trail_20
+  - first:
+      213: -8351524541488279002
+    second: icecream_trail_21
+  - first:
+      213: 311647067650325456
+    second: icecream_trail_22
+  - first:
+      213: -5110397878700032623
+    second: icecream_trail_23
+  - first:
+      213: 8810356252903570670
+    second: icecream_trail_24
+  - first:
+      213: -1674643327402443228
+    second: icecream_trail_25
+  - first:
+      213: -2261096443812313127
+    second: icecream_trail_26
+  - first:
+      213: 8423799914428647586
+    second: icecream_trail_27
+  - first:
+      213: 1335774739943631760
+    second: icecream_trail_28
+  - first:
+      213: 8290399595750697693
+    second: icecream_trail_29
+  - first:
+      213: -3417376579803100066
+    second: icecream_trail_30
+  - first:
+      213: 6722206881716444365
+    second: icecream_trail_31
+  - first:
+      213: 7728036595469095363
+    second: icecream_trail_32
+  - first:
+      213: 5182051606118188056
+    second: icecream_trail_33
+  - first:
+      213: 3618590929082584300
+    second: icecream_trail_34
+  - first:
+      213: 6330277712750016174
+    second: icecream_trail_35
+  - first:
+      213: -3884339892368062745
+    second: icecream_trail_36
+  - first:
+      213: 6398390859091455804
+    second: icecream_trail_37
+  - first:
+      213: 6194545172812273894
+    second: icecream_trail_38
+  - first:
+      213: -8758188122343133929
+    second: icecream_trail_39
+  - first:
+      213: -4861511440870443146
+    second: icecream_trail_40
+  - first:
+      213: 3177054911163105648
+    second: icecream_trail_41
+  - first:
+      213: -5690795659554451096
+    second: icecream_trail_42
+  - first:
+      213: -8670564696593147741
+    second: icecream_trail_43
+  - first:
+      213: -5502062759548765683
+    second: icecream_trail_44
+  - first:
+      213: 5303774638563380983
+    second: icecream_trail_45
+  - first:
+      213: 7221747605676648740
+    second: icecream_trail_46
+  - first:
+      213: -3024477379316501329
+    second: icecream_trail_47
+  - first:
+      213: -4208919339322815545
+    second: icecream_trail_48
+  - first:
+      213: 1603659149155743264
+    second: icecream_trail_49
+  - first:
+      213: 6507653939102990001
+    second: icecream_trail_50
+  - first:
+      213: 4482191229452775606
+    second: icecream_trail_51
+  - first:
+      213: 2076658679523183786
+    second: icecream_trail_52
+  - first:
+      213: 1896625748244453069
+    second: icecream_trail_53
+  - first:
+      213: 1090181353299832272
+    second: icecream_trail_54
+  - first:
+      213: 3212395906346766202
+    second: icecream_trail_55
+  - first:
+      213: -3572662688941871794
+    second: icecream_trail_56
+  - first:
+      213: 4521603533980398712
+    second: icecream_trail_57
+  - first:
+      213: 6214845594276043221
+    second: icecream_trail_58
+  - first:
+      213: -3204447968272283303
+    second: icecream_trail_59
+  - first:
+      213: -2903300687772886347
+    second: icecream_trail_60
+  - first:
+      213: -3263562832018101580
+    second: icecream_trail_61
+  - first:
+      213: 2321558629396823113
+    second: icecream_trail_62
+  - first:
+      213: 7461360863768395559
+    second: icecream_trail_63
+  - first:
+      213: 1425576177168586845
+    second: icecream_trail_64
+  - first:
+      213: 5352339667358602913
+    second: icecream_trail_65
+  - first:
+      213: -6681480124088450609
+    second: icecream_trail_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icecream_trail_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 239
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cce10913dd4c320800000000000000
+      internalID: 2577428091703839819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_1
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 239
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b31f385e6ceb750800000000000000
+      internalID: 6322709615938190151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 239
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4886173e1a7edbd0800000000000000
+      internalID: -2603509264381736883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 220
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f16d8083589b2f0800000000000000
+      internalID: -956586970126606454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_4
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 239
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e47cdb777a801c20800000000000000
+      internalID: 3175189983079986400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 196
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec9ca1d64a49fcd0800000000000000
+      internalID: -2523904448138535698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_6
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 239
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8917d57bbd7bca560800000000000000
+      internalID: 7326432848127029656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 191
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e65573cf35c3afa0800000000000000
+      internalID: -5790567818215467295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 224
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633a8094424f55c10800000000000000
+      internalID: 2041806442763690806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_9
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 224
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9e6e93d53248450800000000000000
+      internalID: 6090031479422118358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_10
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f76f1f0fe96c970800000000000000
+      internalID: 8774875681666793261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_11
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 224
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9521e5654a2a7fa0800000000000000
+      internalID: -5802278692363098723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_12
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3c8359ce15ff1e0800000000000000
+      internalID: -2161919219556891664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_13
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 208
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584df4c8a47cf6ab0800000000000000
+      internalID: -5012568737244523387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_14
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c39ae4028ff6a10800000000000000
+      internalID: 1905013985043365007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_15
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 208
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5469c3de709dc4f0800000000000000
+      internalID: -806829883835980709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_16
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 209
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7543f5aba7483320800000000000000
+      internalID: 2537857192572437882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_17
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 176
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87271df6133edd650800000000000000
+      internalID: 6259408858583757432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_18
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 143
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5eff98cc19e57b0800000000000000
+      internalID: -5233585409283332627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_19
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 138
+        width: 124
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edbfffd93dabad70800000000000000
+      internalID: 9055521939841334756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_20
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 178
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a01f707eb00690800000000000000
+      internalID: -7637895577642949216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_21
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62252a38dac691c80800000000000000
+      internalID: -8351524541488279002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_22
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 178
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbf69a5b51335400800000000000000
+      internalID: 311647067650325456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_23
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dbc2394383419b0800000000000000
+      internalID: -5110397878700032623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_24
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 143
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec75fe255ca44a70800000000000000
+      internalID: 8810356252903570670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ef2b034c872c8e0800000000000000
+      internalID: -1674643327402443228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 137
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d70baf93c8fe90e0800000000000000
+      internalID: -2261096443812313127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a84c76146957e470800000000000000
+      internalID: 8423799914428647586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_28
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 137
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ba74a7c00a98210800000000000000
+      internalID: 1335774739943631760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda23c6028a6d0370800000000000000
+      internalID: 8290399595750697693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_30
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 137
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cc8115b1a0390d0800000000000000
+      internalID: -3417376579803100066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 136
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc156b0b831a4d50800000000000000
+      internalID: 6722206881716444365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_32
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 136
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c19724b6508f3b60800000000000000
+      internalID: 7728036595469095363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_33
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 105
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814ca66ea785ae740800000000000000
+      internalID: 5182051606118188056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_34
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 63
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec0b632741d73230800000000000000
+      internalID: 3618590929082584300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_35
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 101
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6790e5a0aa9d750800000000000000
+      internalID: 6330277712750016174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_36
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 105
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c580b27d081ac0800000000000000
+      internalID: -3884339892368062745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_37
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 63
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fa0421696abc850800000000000000
+      internalID: 6398390859091455804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_38
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 101
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8169ab30277f550800000000000000
+      internalID: 6194545172812273894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_39
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 89
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d21bb3e4aa47680800000000000000
+      internalID: -8758188122343133929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_40
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 63
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6777b671a11788cb0800000000000000
+      internalID: -4861511440870443146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_41
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 89
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07189c3eb9a271c20800000000000000
+      internalID: 3177054911163105648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_42
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8611ceeaf7b3601b0800000000000000
+      internalID: -5690795659554451096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_43
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 89
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8d589d857fba780800000000000000
+      internalID: -8670564696593147741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_44
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ab035421fb4a3b0800000000000000
+      internalID: -5502062759548765683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_45
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fecb44eeeaca9940800000000000000
+      internalID: 5303774638563380983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_46
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 63
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42962e55f2dc83460800000000000000
+      internalID: 7221747605676648740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_47
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4b2ae09d5e606d0800000000000000
+      internalID: -3024477379316501329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_48
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb4463292ae695c0800000000000000
+      internalID: -4208919339322815545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_49
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026bb36ef77514610800000000000000
+      internalID: 1603659149155743264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 48
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1beb76157c4df4a50800000000000000
+      internalID: 6507653939102990001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_51
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 15
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b077eeec21f33e30800000000000000
+      internalID: 4482191229452775606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_52
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 10
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac06b00116c1dc10800000000000000
+      internalID: 2076658679523183786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_53
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc658fbb11b225a10800000000000000
+      internalID: 1896625748244453069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_54
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 50
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dde0303a2a112f00800000000000000
+      internalID: 1090181353299832272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_55
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 10
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc7bb8e09b49c20800000000000000
+      internalID: 3212395906346766202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_56
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de353963a5b6ec0800000000000000
+      internalID: -3572662688941871794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_57
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 50
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8747d0a2576ffbe30800000000000000
+      internalID: 4521603533980398712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d999bce3219f3650800000000000000
+      internalID: 6214845594276043221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_59
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95988edfc838783d0800000000000000
+      internalID: -3204447968272283303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_60
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba5625286765b7d0800000000000000
+      internalID: -2903300687772886347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_61
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baa46735ee75b2d0800000000000000
+      internalID: -3263562832018101580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_62
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cb076f545d73020800000000000000
+      internalID: 2321558629396823113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_63
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 9
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fbae17c241c8760800000000000000
+      internalID: 7461360863768395559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_64
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 8
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d589468eaf9a8c310800000000000000
+      internalID: 1425576177168586845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_65
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6542ec194574a40800000000000000
+      internalID: 5352339667358602913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icecream_trail_66
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 8
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc100e52a3d9643a0800000000000000
+      internalID: -6681480124088450609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icecream_trail_0: 2577428091703839819
+      icecream_trail_1: 6322709615938190151
+      icecream_trail_10: 8774875681666793261
+      icecream_trail_11: -5802278692363098723
+      icecream_trail_12: -2161919219556891664
+      icecream_trail_13: -5012568737244523387
+      icecream_trail_14: 1905013985043365007
+      icecream_trail_15: -806829883835980709
+      icecream_trail_16: 2537857192572437882
+      icecream_trail_17: 6259408858583757432
+      icecream_trail_18: -5233585409283332627
+      icecream_trail_19: 9055521939841334756
+      icecream_trail_2: -2603509264381736883
+      icecream_trail_20: -7637895577642949216
+      icecream_trail_21: -8351524541488279002
+      icecream_trail_22: 311647067650325456
+      icecream_trail_23: -5110397878700032623
+      icecream_trail_24: 8810356252903570670
+      icecream_trail_25: -1674643327402443228
+      icecream_trail_26: -2261096443812313127
+      icecream_trail_27: 8423799914428647586
+      icecream_trail_28: 1335774739943631760
+      icecream_trail_29: 8290399595750697693
+      icecream_trail_3: -956586970126606454
+      icecream_trail_30: -3417376579803100066
+      icecream_trail_31: 6722206881716444365
+      icecream_trail_32: 7728036595469095363
+      icecream_trail_33: 5182051606118188056
+      icecream_trail_34: 3618590929082584300
+      icecream_trail_35: 6330277712750016174
+      icecream_trail_36: -3884339892368062745
+      icecream_trail_37: 6398390859091455804
+      icecream_trail_38: 6194545172812273894
+      icecream_trail_39: -8758188122343133929
+      icecream_trail_4: 3175189983079986400
+      icecream_trail_40: -4861511440870443146
+      icecream_trail_41: 3177054911163105648
+      icecream_trail_42: -5690795659554451096
+      icecream_trail_43: -8670564696593147741
+      icecream_trail_44: -5502062759548765683
+      icecream_trail_45: 5303774638563380983
+      icecream_trail_46: 7221747605676648740
+      icecream_trail_47: -3024477379316501329
+      icecream_trail_48: -4208919339322815545
+      icecream_trail_49: 1603659149155743264
+      icecream_trail_5: -2523904448138535698
+      icecream_trail_50: 6507653939102990001
+      icecream_trail_51: 4482191229452775606
+      icecream_trail_52: 2076658679523183786
+      icecream_trail_53: 1896625748244453069
+      icecream_trail_54: 1090181353299832272
+      icecream_trail_55: 3212395906346766202
+      icecream_trail_56: -3572662688941871794
+      icecream_trail_57: 4521603533980398712
+      icecream_trail_58: 6214845594276043221
+      icecream_trail_59: -3204447968272283303
+      icecream_trail_6: 7326432848127029656
+      icecream_trail_60: -2903300687772886347
+      icecream_trail_61: -3263562832018101580
+      icecream_trail_62: 2321558629396823113
+      icecream_trail_63: 7461360863768395559
+      icecream_trail_64: 1425576177168586845
+      icecream_trail_65: 5352339667358602913
+      icecream_trail_66: -6681480124088450609
+      icecream_trail_7: -5790567818215467295
+      icecream_trail_8: 2041806442763690806
+      icecream_trail_9: 6090031479422118358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

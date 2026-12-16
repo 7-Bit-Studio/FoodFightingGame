@@ -45,8 +45,12 @@ public class Menu : MonoBehaviour
     public void Options()
     {
         Debug.Log("Opening Options");
-        SceneManager.LoadScene(1);
+        uiMenu.showOptionsMenu = !uiMenu.showOptionsMenu;
+    }
 
+    public void MainMenuOptions()
+    {
+        SceneManager.LoadScene(1);
     }
 
     public void MainMenu()

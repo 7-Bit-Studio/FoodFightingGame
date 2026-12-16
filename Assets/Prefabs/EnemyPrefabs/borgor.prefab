@@ -113,7 +113,7 @@ MonoBehaviour:
   defense: 0
   acceleration: 15
   collisionLoops: 1
-  theDrop: {fileID: 8685718274278120859, guid: be9008c03723bec42ad5572eab8e9952, type: 3}
+  theDrop: {fileID: 8435566171762632573, guid: 9db9f3b6c3ccbc0459b431299e5fe700, type: 3}
   animationDuration: 0.25
   isBoss: 0
   textureWidth: 64
@@ -190,4 +190,4 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4

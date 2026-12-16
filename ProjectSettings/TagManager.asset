@@ -50,6 +50,9 @@ TagManager:
   - name: Forground
     uniqueID: 58833897
     locked: 0
+  - name: Above Panel
+    uniqueID: 3078732831
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
