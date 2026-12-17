@@ -34,10 +34,8 @@ public class UIText : MonoBehaviour
     public GameObject WinScreen;
     private Transform TopLeftCorner;
     [SerializeField] private Transform abovePlayer;
-    private Functions funcs = new();
     private FunctionsInstance funcInst = new();
     private PlayerController movement;
-    private float fpsLow;
     private float currFPS;
     private float roundedFPS;
     private string docPath = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
@@ -56,14 +54,12 @@ public class UIText : MonoBehaviour
     public bool showWinScreen;
 
     public bool showOptionsMenu;
-    private float elapsed;
-    private int frames;
-    [SerializeField] private bool showWASDPrompt;
     public bool showPauseMenu = false;
-    private bool wPressed;
-    private bool aPressed;
-    private bool sPressed;
-    private bool dPressed;
+    private int wPressed;
+    private int aPressed;
+    private int sPressed;
+    private int dPressed;
+    private bool allKeysPressed = false;
 
 
     void Loginit_()
@@ -76,14 +72,12 @@ public class UIText : MonoBehaviour
     {
         if (debugLogging) Loginit_();
         movement = GetComponent<PlayerController>();
-        fpsLow = float.PositiveInfinity;
         data = movement.data;
         playerVel = data.velocity;
         
         prevPlayerVel1 = new Vector3[averageDuration];
         prevPlayerVel2 = new Vector3[averageDuration + 1];
         showDebugInfo = false;
-        showWASDPrompt = true;
     }
 
     void ScreenInit()
@@ -118,6 +112,10 @@ public class UIText : MonoBehaviour
     public void Update()
     {
         HandleInputs();
+        allKeysPressed = wPressed * aPressed * sPressed * dPressed != 0;
+
+        WASDPrompt.gameObject.SetActive(!allKeysPressed);
+        promptBackground.SetActive(!allKeysPressed);
 
         if (!showDebugInfo)
         {
@@ -125,41 +123,38 @@ public class UIText : MonoBehaviour
             FPSTextElement.gameObject.SetActive(false);
             SpeedElement.gameObject.SetActive(false);
         }
-        else if (showDebugInfo)
+        else
         {
             PositionElement.gameObject.SetActive(true);
             FPSTextElement.gameObject.SetActive(true);
             SpeedElement.gameObject.SetActive(true);
         }
+
         if (!showPauseMenu)
         {
-            PauseMenu.gameObject.SetActive(false);
-        } else if (showPauseMenu)
-        {
-            PauseMenu.gameObject.SetActive(true);
+            PauseMenu.SetActive(false);
         }
-        if (showWASDPrompt)
+        else
         {
-            WASDPrompt.gameObject.SetActive(true);
-            promptBackground.gameObject.SetActive(true);
-        } else if (!showWASDPrompt)
-        {
-            WASDPrompt.gameObject.SetActive(false);
-            promptBackground.gameObject.SetActive(false);
+            PauseMenu.SetActive(true);
         }
-        if (wPressed && aPressed && sPressed && dPressed && showWASDPrompt)
-        {
-            showWASDPrompt = false;
-        }
+
         if (showWinScreen)
         {
-            WinScreen.gameObject.SetActive(true);
-        } if (showOptionsMenu) 
+            WinScreen.SetActive(true);
+        }
+        else
         {
-            OptionsMenu.gameObject.SetActive(true);
-        } else if (!showOptionsMenu)
+            WinScreen.SetActive(false);
+        }
+
+        if (showOptionsMenu) 
         {
-            OptionsMenu.gameObject.SetActive(false);
+            OptionsMenu.SetActive(true);
+        } 
+        else 
+        {
+            OptionsMenu.SetActive(false);
         }
 
         data = movement.data;
@@ -200,26 +195,11 @@ public class UIText : MonoBehaviour
         {
             showDebugInfo = !showDebugInfo;
         }
-        if (Keyboard.current.wKey.wasPressedThisFrame)
-        {
-            wPressed = true;
-        }
-        if (Keyboard.current.aKey.wasPressedThisFrame)
-        {
-            aPressed = true;
-        }
-        if (Keyboard.current.sKey.wasPressedThisFrame)
-        {
-            sPressed = true;
-        }
-        if (Keyboard.current.dKey.wasPressedThisFrame)
-        {
-            dPressed = true;
-        }
-        if (Keyboard.current.escapeKey.wasPressedThisFrame)
-        {
-            showPauseMenu = !showPauseMenu;
-        }
+        if (Keyboard.current.wKey.wasPressedThisFrame) wPressed = 1;
+        if (Keyboard.current.aKey.wasPressedThisFrame) aPressed = 1;
+        if (Keyboard.current.sKey.wasPressedThisFrame) sPressed = 1;
+        if (Keyboard.current.dKey.wasPressedThisFrame) dPressed = 1;
+        if (Keyboard.current.escapeKey.wasPressedThisFrame) showPauseMenu = !showPauseMenu;
     }
 
     void SetText(Text textElement, string text)
