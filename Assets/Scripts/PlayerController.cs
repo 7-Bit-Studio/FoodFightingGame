@@ -24,7 +24,6 @@ public class PlayerController : MonoBehaviour
     public bool canMove = true;
     [SerializeField] private InputActionReference moveActionReference;
     [SerializeField] private Texture2D playerTexture;
-    [SerializeField] private GameObject GameOverScreen;
     [SerializeField] private float maxSpeed = 5f;
     [SerializeField] private float playerAcc = 5f;
 
@@ -50,6 +49,11 @@ public class PlayerController : MonoBehaviour
     private Vector2 moveInputVector2;
     private Vector3 moveInput;
     private int baseMult = 1;
+
+    [SerializeField] private float invulnTime = 1.0f;
+
+    private float SincelastHit = 0.0f;
+
 
     // PlayerController values
     public Vector3 playerPos;
@@ -82,8 +86,9 @@ public class PlayerController : MonoBehaviour
     private ContactFilter2D filter;
 
 
-    //CraftingMenu
+    //Menus
     private CraftingMenu cMenu;
+    private UIText uiMenu;
 
 
     void Start()
@@ -108,12 +113,7 @@ public class PlayerController : MonoBehaviour
             RangedAttacks = new GameObject[] { Instantiate(playerRangedAttackPrefab) };
         }
 
-        if (GameOverScreen == null)
-        {
-            Debug.LogWarning("GameOverScreen is not assigned in the inspector.");
-            GameOverScreen = new GameObject("GameOverScreen", typeof(GameOver));
-            GameOverScreen.SetActive(false);
-        }
+        
         MeleeAttacks[0].GetComponent<PlayerAttackMelee>().range = attackRange;
         MeleeAttacks[0].GetComponent<PlayerAttackMelee>().doesStun = false;
 
@@ -132,6 +132,7 @@ public class PlayerController : MonoBehaviour
         playerPos = transform.position;
 
         cMenu = GetComponent<CraftingMenu>();
+        uiMenu = GetComponent<UIText>();
 
         facing = VarTypes.Direction.Down;
 
@@ -141,9 +142,6 @@ public class PlayerController : MonoBehaviour
         data.direction = facing;
 
         currentSprite = playerSprites[6];
-
-        GameOverScreen.SetActive(false);
-        GameOverScreen.transform.position = playerPos;
 
         transform.Find("Main Camera").position = playerPos + new Vector3(0, 0, -10);
         GetComponent<SpriteRenderer>().sprite = currentSprite;
@@ -164,6 +162,8 @@ public class PlayerController : MonoBehaviour
         Debug.Log(transform.position);
         Debug.Log(playerPos);
         Debug.Log(playerVel);
+
+        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
         if (cheatMode)
         {
             baseMult = 1000;
@@ -186,12 +186,14 @@ public class PlayerController : MonoBehaviour
                 }
             }
         }
+        
 
-        canMove = !cMenu.showCraftingMenu;
 
         // Setting current-frame constants
         deltaTime = Time.deltaTime;
         moveAction = moveActionReference.action;
+
+        SincelastHit += deltaTime;
 
         HandleInputs();
     
@@ -320,11 +322,9 @@ public class PlayerController : MonoBehaviour
 
     void HandleInputs()
     {
-
         if (!canMove) return;
 
         if (GlobalVars.gameIsPaused) return;
-
         if (Keyboard.current.ctrlKey.isPressed && Keyboard.current.qKey.wasPressedThisFrame)
         {
             string debugImageName = "Hide-the-pain-Harold-large-meme-8_0";
@@ -515,19 +515,23 @@ public class PlayerController : MonoBehaviour
 
     public void OnHit(int damage)
     {
+
         Debug.Log("OnHit Entered");
+        if (SincelastHit < invulnTime) return;
         int dealtDamage = damage - defense;
         dealtDamage = Math.Max(0, dealtDamage);
 
         health -= dealtDamage;
         data.health = health;
         timeAtLastHit = Time.time;
+        SincelastHit = 0;
 
         Debug.Log($"Player took {dealtDamage} damage. Health is now {health}. Time since last hit: {Time.time - timeAtLastHit}");
 
         if (health <= 0 && canDie && !cheatMode)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            //SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            uiMenu.GameOver();
         }
     }
 }

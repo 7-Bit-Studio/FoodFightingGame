@@ -1,13 +1,19 @@
 fileFormatVersion: 2
-guid: 1a521dc8f0eed6a4f98f6935013487c6
+guid: 230b2f727dd22be4f8e460c9540c901a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -529772052594627517
-    second: Drawing-1.sketchpad_0
+      213: -5941269532982766630
+    second: Compass_0
   - first:
-      213: 2824012525765496610
-    second: Drawing-1.sketchpad_1
+      213: -2137532206259155208
+    second: Compass_1
+  - first:
+      213: 6285831312349965388
+    second: Compass_2
+  - first:
+      213: 501885864967943994
+    second: Compass_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -40,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -118,13 +124,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Drawing-1.sketchpad_0
+      name: Compass_0
       rect:
         serializedVersion: 2
-        x: 291
-        y: 1002
-        width: 127
-        height: 127
+        x: 2
+        y: 49
+        width: 45
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,20 +139,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 34cea21002fd5a8f0800000000000000
-      internalID: -529772052594627517
+      spriteID: ad316b386de5c8da0800000000000000
+      internalID: -5941269532982766630
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Drawing-1.sketchpad_1
+      name: Compass_1
       rect:
         serializedVersion: 2
-        x: 398
-        y: 732
-        width: 2025
-        height: 540
+        x: 50
+        y: 49
+        width: 45
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,8 +161,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 22f818f0e68e03720800000000000000
-      internalID: 2824012525765496610
+      spriteID: 8fe47f598c5f552e0800000000000000
+      internalID: -2137532206259155208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Compass_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ca5aa5642cb3750800000000000000
+      internalID: 6285831312349965388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Compass_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37343bf88e07f600800000000000000
+      internalID: 501885864967943994
       vertices: []
       indices: 
       edges: []
@@ -175,8 +225,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Drawing-1.sketchpad_0: -529772052594627517
-      Drawing-1.sketchpad_1: 2824012525765496610
+      Compass_0: -5941269532982766630
+      Compass_1: -2137532206259155208
+      Compass_2: 6285831312349965388
+      Compass_3: 501885864967943994
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

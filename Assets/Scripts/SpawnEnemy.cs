@@ -1,5 +1,8 @@
-using UnityEngine;
 using Assets.Globals;
+using Unity.VisualScripting;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.UIElements;
 
 public class SpawnEnemy : MonoBehaviour
 {
@@ -9,9 +12,15 @@ public class SpawnEnemy : MonoBehaviour
     [SerializeField] private float spawnIntervalMin = 0.5f;
     [SerializeField] private float spawnIntervalMax = 2f;
     [SerializeField] private float spawnRadius = 5f;
+
+    [SerializeField] private bool isBoss = false;
     private Functions funcs = new();
 	private FunctionsInstance funcInst = new();
 	private float nextSpawnTime;
+
+    private GameObject player;
+    private CraftingMenu cMenu;
+    private UIText uiMenu;
 
     // Start is called before the first frame update
     void Start()
@@ -21,12 +30,17 @@ public class SpawnEnemy : MonoBehaviour
             Debug.LogError("No possible enemies assigned to SpawnEnemy script.");
             return;
         }
+
+        player = funcInst.GetSiblingGameObject("Player");
+        cMenu = player.GetComponent<CraftingMenu>();
+        uiMenu = player.GetComponent<UIText>();
     }
 
 	// Update is called once per frame
 	void Update()
 	{
-        if(Time.time >= nextSpawnTime)
+        if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
+        if (Time.time >= nextSpawnTime)
         {
             DoSpawnEnemy();
         }
@@ -61,5 +75,9 @@ public class SpawnEnemy : MonoBehaviour
         enemyPrefab.transform.position += new Vector3(distance * Mathf.Cos(angle), distance * Mathf.Sin(angle), 0);
         enemyPrefab.GetComponent<EnemyController>().isStunned = false;
         enemyPrefab.GetComponent<EnemyController>().enemyAttack = PossibleEnemies[randomIndex].GetComponent<EnemyController>().enemyAttack;
+        if (isBoss)
+        {
+            Destroy(this.gameObject);
+        }
     }
 }

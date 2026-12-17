@@ -252,6 +252,20 @@ namespace Assets.Globals
             }
         }
 
+        public struct Recipe
+        {
+            public string name;
+            public int id;
+            public Sprite sprite;
+
+            public Recipe(string name, int id, Sprite sprite)
+            {
+                this.name = name;
+                this.id = id;
+                this.sprite = sprite;
+            }
+        }
+
         public struct EnemyData
         {
             public GameObject gameObject;
@@ -272,20 +286,142 @@ namespace Assets.Globals
             new() {
                 name = "Borgor Shield",
                 id = 0,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons_24")
             },
             new() {
-                name = "Ketchup Bottle",
-                id = 1,                
+                name = "Ketchup Sprayer",
+                id = 1,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons_2")
+            },
+            new()
+            {
+                name = "Spatula",
+                id = 2,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons_0")
+            },
+            new()
+            {
+                name = "Molotov Pepper",
+                id = 3,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons_26")
+            },
+            new()
+            {
+                name = "Garlic Bow",
+                id = 4,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons 2_0")
+            },
+            new()
+            {
+                name = "Carrot Javelin",
+                id = 5,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons 2_8")
+            },
+            new()
+            {
+                name = "Ice Cream Trap",
+                id = 6,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Weapons 2_12")
             },
             new() {
-                name = "Example Item 3",
-                id = 2
+                name = "Half Bun",
+                id = 7,
+                sprite = Resources.Load<Sprite>("Sprite/Items/Craft items_2")
             },
             new(){
-                name = "Example Item 4",
-                id = 3
+                name = "Ketchup Bottle",
+                id = 8,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Craft items_0")
+            },
+            new()
+            {
+                name = "Ketchup Lid",
+                id = 9,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Craft items_1")
+            },
+            new()
+            {
+                name = "Garlic Stem",
+                id = 10,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Enemy drops_0")
+            },
+            new()
+            {
+                name = "Strawberry",
+                id = 11,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Enemy drops_3")
+            },
+            new()
+            {
+                name = "Carrot",
+                id = 12,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Enemy drops_4")
+            },
+            new()
+            {
+                name = "Ice Cream",
+                id = 13,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Enemy drops_6")
+            },
+            new()
+            {
+                name = "Cone Bit",
+                id = 14,
+                sprite = Resources.Load<Sprite>("Sprites/Items/Enemy drops_7")
             }
+
+
         };
+
+        public static VarTypes.Recipe[] recipes =
+        {
+            new()
+            {
+                name = "Ketchup Sprayer",
+                id = 0,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_7")
+
+            },
+            new()
+            {
+                name = "Jam",
+                id = 1,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_8")
+            },
+            new() 
+            {
+                name = "Molotov Pepper",
+                id = 2,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_9")
+            },
+            new()
+            {
+                name = "Burger Shield",
+                id = 3,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_10")
+            },
+            new()
+            {
+                name = "Garlic Bow",
+                id = 4,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_11")
+            },
+            new()
+            {
+                name = "Carrot Javilen",
+                id = 5,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_12")
+            },
+            new()
+            {
+                name = "Ice Cream Trap",
+                id = 6,
+                sprite = Resources.Load<Sprite>("Sprites/HUD&UI/Crafting menu_13")
+            }
+
+        };
+
+        public Transform PlayerPosBeforeHouse;
 
         public static float framesPerSecond;
     }

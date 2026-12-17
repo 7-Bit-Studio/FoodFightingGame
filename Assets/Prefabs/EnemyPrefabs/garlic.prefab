@@ -113,7 +113,7 @@ MonoBehaviour:
   defense: 0
   acceleration: 15
   collisionLoops: 1
-  theDrop: {fileID: 0}
+  theDrop: {fileID: 7389942597089588465, guid: 62108a2d73d947d42bda75b23c1902b8, type: 3}
   animationDuration: 0.25
   isBoss: 0
   textureWidth: 128
@@ -122,10 +122,10 @@ MonoBehaviour:
   exitDetectionRadius: 15
   damage: 10
   attackDelay: 100
-  enemyAttack: {fileID: 0}
+  enemyAttack: {fileID: 2800000, guid: 42c3edb47de3e3d4596b9360a63db599, type: 3}
   doesAttackAffectEnemySprite: 0
   doesAttackKillEnemy: 0
-  dropItemID: 0
+  dropItemID: 10
   isStunned: 0
   isFarAway: 0
 --- !u!58 &9005301812023351134
@@ -190,4 +190,4 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
