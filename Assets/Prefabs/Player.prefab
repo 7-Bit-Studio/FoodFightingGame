@@ -1049,7 +1049,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FPS
   bucketCount: 8
-  targetFPS: 144
+  targetFPS: -1
 --- !u!114 &4653339814167236600
 MonoBehaviour:
   m_ObjectHideFlags: 0

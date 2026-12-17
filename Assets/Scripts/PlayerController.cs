@@ -74,6 +74,12 @@ public class PlayerController : MonoBehaviour
     public VarTypes.Item[] inventory;
     [SerializeField] private GameObject playerMeleeAttackPrefab;
     [SerializeField] private GameObject playerRangedAttackPrefab;
+    private CircleCollider2D playerCollider;
+    [SerializeField] private LayerMask wallLayer;
+    private float radius;
+    private static readonly Vector2[] dirs = { Vector2.up, Vector2.down, Vector2.left, Vector2.right };
+    private readonly RaycastHit2D[] hits = new RaycastHit2D[8];
+    private ContactFilter2D filter;
 
 
     //CraftingMenu
@@ -144,6 +150,12 @@ public class PlayerController : MonoBehaviour
         Debug.Log(transform.position);
         Debug.Log(playerPos);
         UpdatePosition();
+
+        playerCollider = gameObject.GetComponent<CircleCollider2D>();
+        radius = playerCollider.radius;
+        filter = new ContactFilter2D();
+        filter.SetLayerMask(wallLayer);
+        filter.useTriggers = false;
     }
 
     // Update is called once per frame
@@ -390,8 +402,8 @@ public class PlayerController : MonoBehaviour
         if (GlobalVars.gameIsPaused) return;
 
         AccelerationMovement();
+        HandleCollisions();
 
-        UpdatePosition();
         data.velocity = playerVel;
         data.position = playerPos;
         float epsilon = 0.001f;
@@ -429,6 +441,37 @@ public class PlayerController : MonoBehaviour
 
         data.direction = facing;
         GameOverScreen.transform.position = playerPos;
+
+        UpdatePosition();
+
+        transform.position = playerPos;
+    }
+
+    void HandleCollisions()
+    {
+        Vector3 nextPlayerPos = playerPos + deltaTime * playerVel;
+            
+        for (int d = 0; d < dirs.Length; d++)
+        {
+            int count = playerCollider.Raycast(dirs[d], filter, hits, radius);
+            if(funcInst.DotProduct(playerVel, (Vector3)dirs[d]) <= 0)
+            {
+                continue;
+            }
+            for (int i = 0; i < count; i++)
+            {
+                nextPlayerPos -= (Vector3)dirs[d] * (radius/(hits[i].distance + radius) - 0.5f);
+                if (d < 2) {
+                    playerVel.y = 0;
+                }
+                if(d >= 2)
+                {
+                    playerVel.x = 0;
+                }
+            }
+        }
+
+        playerPos += deltaTime * playerVel;
     }
 
     void UpdatePlayerFacingDirection()
@@ -462,8 +505,6 @@ public class PlayerController : MonoBehaviour
     }
     void UpdatePosition()
     {
-        transform.position += deltaTime * playerVel;
-        playerPos = transform.position;
 
         data.position = playerPos;
         data.velocity = playerVel;
