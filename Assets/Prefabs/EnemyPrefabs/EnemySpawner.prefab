@@ -16,7 +16,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7377928468226482571
 Transform:
   m_ObjectHideFlags: 0
@@ -51,8 +51,12 @@ MonoBehaviour:
   - {fileID: 1915040627272228438, guid: dcea80869ed3fe048bce05df73e616b0, type: 3}
   - {fileID: 1942248032317836268, guid: 8cbb649cbad90f34c96c4fa8dbb5e473, type: 3}
   - {fileID: 8319133568348624070, guid: 0d643fbadc47e08429e5d224f37e0b61, type: 3}
+  - {fileID: 1942248032317836268, guid: 9be3c0b649c234e4c9a8de4ddc6d4260, type: 3}
+  - {fileID: 1226835006066325218, guid: 0551fc9b785976a4a8601b01ca116c65, type: 3}
+  - {fileID: 6897453992437839744, guid: 84fbd294ada3e2c4bad8969f9b9d636a, type: 3}
   randomizeSpawnDelay: 1
   randomizeSpawnPosition: 1
-  spawnIntervalMin: 0.5
+  spawnIntervalMin: 0.05
   spawnIntervalMax: 2
   spawnRadius: 3
+  isBoss: 0

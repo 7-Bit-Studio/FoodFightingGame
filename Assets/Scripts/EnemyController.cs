@@ -90,6 +90,7 @@ public class EnemyController : MonoBehaviour
         playerController = player.GetComponent<PlayerController>();
         cMenu = player.GetComponent<CraftingMenu>();
         uiMenu = player.GetComponent<UIText>();
+        GetComponent<CircleCollider2D>().isTrigger = true;
 
         playerData = playerController.data;
 

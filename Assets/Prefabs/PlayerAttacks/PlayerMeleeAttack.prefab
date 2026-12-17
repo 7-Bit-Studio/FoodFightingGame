@@ -108,10 +108,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
   damage: 10
-  swingSpeed: 228.1
+  swingSpeed: 499.2
   range: 3
   swingAngle: 45
-  doesStun: 0
+  doesStun: 1
 --- !u!61 &6424238676787312420
 BoxCollider2D:
   m_ObjectHideFlags: 0

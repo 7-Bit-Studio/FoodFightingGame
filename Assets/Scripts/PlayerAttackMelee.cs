@@ -8,7 +8,7 @@ public class PlayerAttackMelee : MonoBehaviour
     public float swingSpeed = 20;
     public float range = 5;
     public float swingAngle = 90;
-    public bool doesStun = false;
+    public bool doesStun = true;
     private float deltaTime;
     private float startRot;
     private bool isAttacking;
@@ -23,8 +23,15 @@ public class PlayerAttackMelee : MonoBehaviour
         player = funcInst.GetSiblingGameObject("Player").GetComponent<PlayerController>();
         transform.gameObject.SetActive(false);
         startRot = transform.rotation.eulerAngles.z;
-        transform.localScale = transform.localScale * range;
+        transform.localScale = transform.localScale * range/3;
         playerData = player.data;
+
+        if(!TryGetComponent<BoxCollider2D>(out BoxCollider2D boxCollider))
+        {
+            gameObject.AddComponent<BoxCollider2D>();
+            gameObject.GetComponent<BoxCollider2D>().isTrigger = true;
+            gameObject.GetComponent<BoxCollider2D>().size = new Vector2(1, 1);
+        }
     }
 
     // Update is called once per frame
@@ -99,6 +106,7 @@ public class PlayerAttackMelee : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        Debug.Log($"Collided with {collision.gameObject.name}");
         if (collision.gameObject.GetComponent<EnemyController>() == null) return;
         collision.gameObject.GetComponent<EnemyController>().OnHit(damage, doesStun);
     }

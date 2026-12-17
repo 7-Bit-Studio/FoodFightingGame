@@ -8,7 +8,7 @@ public class PlayerAttackRanged : MonoBehaviour
     public int damage = 10;
     public float speed = 20;
     public float maxDistance = 10;
-    public bool doesStun = true;
+    public bool doesStun = false;
     private Vector3 AttackVel;
     private Transform AttackPos;
     private float deltaTime;

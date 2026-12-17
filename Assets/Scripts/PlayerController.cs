@@ -94,12 +94,13 @@ public class PlayerController : MonoBehaviour
     private UIText uiMenu;
 
 
-    void Start()
+    void Awake()
     {
         Debug.Log(transform.position);
         Debug.Log(playerPos);
+        playerPos = transform.position;
 
-        transform.position = Vector3.zero;
+        //transform.position = Vector3.zero;
         // Preliminary checks
         if (moveActionReference == null)
         {
@@ -109,16 +110,18 @@ public class PlayerController : MonoBehaviour
 
         if(MeleeAttacks == null || MeleeAttacks.Length == 0)
         {
-            MeleeAttacks = new GameObject[] { Instantiate(playerMeleeAttackPrefab) };
+            MeleeAttacks = new GameObject[6];
         }
         if(RangedAttacks == null || RangedAttacks.Length == 0)
         {
-            RangedAttacks = new GameObject[] { Instantiate(playerRangedAttackPrefab) };
+            RangedAttacks = new GameObject[6];
         }
 
-        
+        MeleeAttacks[0] = Instantiate(playerMeleeAttackPrefab);
+        RangedAttacks[0] = Instantiate(playerRangedAttackPrefab);
+
         MeleeAttacks[0].GetComponent<PlayerAttackMelee>().range = attackRange;
-        MeleeAttacks[0].GetComponent<PlayerAttackMelee>().doesStun = false;
+        MeleeAttacks[0].GetComponent<PlayerAttackMelee>().doesStun = true;
 
         RangedAttacks[0].GetComponent<PlayerAttackRanged>().maxDistance = attackRange;
         RangedAttacks[0].GetComponent<PlayerAttackRanged>().doesStun = true;
@@ -162,9 +165,6 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     public void Update()
     {
-        Debug.Log(transform.position);
-        Debug.Log(playerPos);
-        Debug.Log(playerVel);
 
         if (uiMenu.GameOverScreen.activeSelf || cMenu.showCraftingMenu || uiMenu.showPauseMenu || uiMenu.showWinScreen) return;
         if (cheatMode)

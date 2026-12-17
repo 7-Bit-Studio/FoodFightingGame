@@ -236,7 +236,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   sound: {fileID: 702019964}
-  player: {fileID: 0}
+  player: {fileID: 4653339814167236600, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
 --- !u!1 &246292736
 GameObject:
   m_ObjectHideFlags: 0

@@ -107,5 +107,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
   damage: 10
   speed: 20
-  maxDistance: 10
-  doesStun: 1
+  maxDistance: 3
+  doesStun: 0
