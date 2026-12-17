@@ -1065,7 +1065,7 @@ MonoBehaviour:
   canMove: 1
   moveActionReference: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   playerTexture: {fileID: 2800000, guid: af3b3368c94950d40b61a4fe601b13ff, type: 3}
-  GameOverScreen: {fileID: 0}
+  GameOverScreen: {fileID: 2850584105115319379, guid: 57e6e473957dcfd46bb14201ba90c504, type: 3}
   maxSpeed: 5
   playerAcc: 25
   attackRange: 3
@@ -1081,6 +1081,7 @@ MonoBehaviour:
   canDie: 1
   dashCooldown: 1
   dashSpeed: 2
+  invulnTime: 1
   playerPos: {x: 0, y: 0, z: 0}
   playerVel: {x: 0, y: 0, z: 0}
   inventory: []
@@ -1102,6 +1103,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CraftingMenu
   CMenu: {fileID: 2959332173247929219}
+  Inventory: {fileID: 0}
+  Book: {fileID: 0}
+  Page1: {fileID: 0}
+  Page2: {fileID: 0}
+  Page3: {fileID: 0}
+  Page4: {fileID: 0}
+  Page5: {fileID: 0}
+  Page6: {fileID: 0}
+  Page7: {fileID: 0}
+  Page8: {fileID: 0}
+  Combiner: {fileID: 0}
+  FinalProduct: {fileID: 0}
+  BookLeftArrow: {fileID: 0}
+  BookRightArrow: {fileID: 0}
+  InvLeftArrow: {fileID: 0}
+  InvRightArrow: {fileID: 0}
   showCraftingMenu: 0
 --- !u!114 &4348614517689816146
 MonoBehaviour:
@@ -1122,8 +1139,15 @@ MonoBehaviour:
   debugLogging: 0
   WASDPrompt: {fileID: 2782056700198763241}
   promptBackground: {fileID: 7628047466218219029}
+  PauseMenu: {fileID: 0}
+  OptionsMenu: {fileID: 0}
+  GameOverScreen: {fileID: 0}
+  WinScreen: {fileID: 0}
   abovePlayer: {fileID: 7673780244600089113}
+  showWinScreen: 0
+  showOptionsMenu: 0
   showWASDPrompt: 0
+  showPauseMenu: 0
 --- !u!58 &8615920454434297348
 CircleCollider2D:
   m_ObjectHideFlags: 0

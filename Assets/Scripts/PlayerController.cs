@@ -24,6 +24,7 @@ public class PlayerController : MonoBehaviour
     public bool canMove = true;
     [SerializeField] private InputActionReference moveActionReference;
     [SerializeField] private Texture2D playerTexture;
+    [SerializeField] private GameObject GameOverScreen;
     [SerializeField] private float maxSpeed = 5f;
     [SerializeField] private float playerAcc = 5f;
 
@@ -78,6 +79,8 @@ public class PlayerController : MonoBehaviour
     public VarTypes.Item[] inventory;
     [SerializeField] private GameObject playerMeleeAttackPrefab;
     [SerializeField] private GameObject playerRangedAttackPrefab;
+
+
     private CircleCollider2D playerCollider;
     [SerializeField] private LayerMask wallLayer;
     private float radius;
