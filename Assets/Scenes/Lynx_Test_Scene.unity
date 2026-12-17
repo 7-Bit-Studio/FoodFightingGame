@@ -147,14 +147,6 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 4653339814167236600, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-      propertyPath: wallLayer.m_Bits
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 6170537872098683015, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-      propertyPath: targetFPS
-      value: -1
-      objectReference: {fileID: 0}
     - target: {fileID: 6391236235992865940, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: m_DynamicOccludee
       value: 0
@@ -195,10 +187,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 8615920454434297348, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8831837833102331978, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
@@ -214,10 +202,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8244672825021101286, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 2016320142}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
 --- !u!1 &159485614
 GameObject:
@@ -936,26 +921,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2016320131 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8244672825021101286, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-  m_PrefabInstance: {fileID: 28572230}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2016320142
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2016320131}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d56aff09ce3b4964ba24e0c27ed812d7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerCollider
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 8
 --- !u!1001 &1857346483203449997
 PrefabInstance:
   m_ObjectHideFlags: 0
