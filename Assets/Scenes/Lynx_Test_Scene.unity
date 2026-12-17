@@ -147,10 +147,6 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 4653339814167236600, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
-      propertyPath: GameOverScreen
-      value: 
-      objectReference: {fileID: 2850584105115319379, guid: 57e6e473957dcfd46bb14201ba90c504, type: 3}
     - target: {fileID: 6391236235992865940, guid: a82afe73fc6228d45aa30ea90472e944, type: 3}
       propertyPath: m_DynamicOccludee
       value: 0
