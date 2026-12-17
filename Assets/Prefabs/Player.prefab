@@ -1086,6 +1086,9 @@ MonoBehaviour:
   inventory: []
   playerMeleeAttackPrefab: {fileID: 7630142083507068408, guid: 4a956b52682e04f42b317562539c0fe8, type: 3}
   playerRangedAttackPrefab: {fileID: 1744228542935970917, guid: a4b68448cfa1d134eac1472e8e149c4d, type: 3}
+  wallLayer:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!114 &7132937257121017732
 MonoBehaviour:
   m_ObjectHideFlags: 0
